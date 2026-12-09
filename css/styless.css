@@ -1,0 +1,230 @@
+:root {
+    --color-background: #0D121C ;
+    --color-surface: #1C2333;
+    --color-surface-light: #222e38;
+
+    --color-accent: #D6F98A ;
+    --color-accent-hover: #0D121C ;
+
+    --color-text: #FFFFFF ;
+    --color-text-muted: #8A93A6 ;
+
+    --font-primary: 'Inter', sans-serif;
+
+    --container-width: 1200px;
+
+    --border-radius: 24px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--color-background);
+    color: var(--color-text);
+    font-family: var(--font-primary);
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button,
+input {
+    font: inherit;
+}
+
+button,
+a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+.kx-shell-07 {
+    width: 100%;
+    min-height: 100vh;
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            ellipse at 15% 20%,
+            rgba(93, 132, 85, 0.16),
+            transparent 38%
+        ),
+        radial-gradient(
+            ellipse at 90% 55%,
+            rgba(72, 115, 85, 0.12),
+            transparent 35%
+        ),
+        var(--color-background);
+}
+
+.site-header {
+    width: 100%;
+    max-width: var(--container-width);
+    margin: 0 auto;
+
+    padding: 24px 5%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+}
+
+.logo {
+    color: var(--color-text);
+    font-size: 21px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.main-navigation {
+    width: 100%;
+}
+
+.navigation-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+
+    list-style: none;
+}
+
+.navigation-list a {
+    color: var(--color-text-muted);
+    font-size: 12px;
+    transition: color 0.3s ease;
+}
+
+.navigation-list a:hover,
+.navigation-list a:focus-visible {
+    color: var(--color-accent);
+}
+
+.hero-section {
+    width: 100%;
+    min-height: 520px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 70px 5% 100px;
+}
+
+.hero-content {
+    width: 100%;
+    max-width: 850px;
+
+    text-align: center;
+}
+
+.hero-content h1 {
+    font-size: clamp(32px, 7vw, 64px);
+    font-weight: 700;
+    line-height: 1.12;
+    letter-spacing: -2px;
+
+    margin-bottom: 24px;
+}
+
+.text-accent {
+    color: var(--color-accent);
+}
+
+.hero-description {
+    max-width: 620px;
+    margin: 0 auto 30px;
+
+    color: var(--color-text-muted);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* FORMULARIOS */
+
+.subscribe-form {
+    width: 100%;
+    max-width: 440px;
+
+    margin: 0 auto;
+
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.subscribe-form input {
+    width: 100%;
+    min-width: 0;
+
+    padding: 13px 18px;
+
+    color: var(--color-text);
+    background-color: transparent;
+
+    border: 1px solid #58636a;
+    border-radius: 30px;
+
+    outline: none;
+}
+
+.subscribe-form input::placeholder {
+    color: var(--color-text-muted);
+    font-size: 12px;
+}
+
+.subscribe-form input:focus {
+    border-color: var(--color-accent);
+    outline: 2px solid var(--color-accent);
+    outline-offset: 3px;
+}
+
+.subscribe-form button {
+    padding: 12px 25px;
+
+    border: none;
+    border-radius: 30px;
+
+    background-color: var(--color-accent);
+    color: #172018;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.subscribe-form button:hover {
+    background-color: var(--color-accent-hover);
+}
+
+/* TEXTO OCULTO VISUALMENTE */
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
